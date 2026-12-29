@@ -1,0 +1,308 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Aimen Tahir | Data Analyst Portfolio</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f5f9fc;
+    color: #263746;
+    line-height: 1.7;
+}
+
+header {
+    background: white;
+    padding: 18px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    box-shadow: 0 2px 12px #dce5ed;
+    z-index: 10;
+}
+
+.logo {
+    color: #087e8b;
+    font-size: 22px;
+    font-weight: bold;
+}
+
+nav a {
+    text-decoration: none;
+    color: #34495e;
+    margin-left: 20px;
+    font-size: 14px;
+}
+
+nav a:hover {
+    color: #087e8b;
+}
+
+.hero {
+    padding: 100px 8%;
+    background: linear-gradient(120deg, #e2f4f8, #f5f9fc);
+    text-align: center;
+}
+
+.hero h1 {
+    font-size: 46px;
+    color: #153b50;
+    margin-bottom: 10px;
+}
+
+.hero h2 {
+    color: #087e8b;
+    font-size: 23px;
+    margin-bottom: 18px;
+}
+
+.hero p {
+    max-width: 650px;
+    margin: auto;
+    color: #526575;
+}
+
+.btn {
+    display: inline-block;
+    background: #087e8b;
+    color: white;
+    text-decoration: none;
+    padding: 12px 25px;
+    border-radius: 7px;
+    margin-top: 25px;
+}
+
+.btn:hover {
+    background: #075e69;
+}
+
+section {
+    padding: 65px 10%;
+}
+
+.section-title {
+    text-align: center;
+    font-size: 30px;
+    color: #153b50;
+    margin-bottom: 30px;
+}
+
+.about {
+    max-width: 800px;
+    margin: auto;
+    text-align: center;
+}
+
+.skills-grid, .projects-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+    gap: 20px;
+}
+
+.card {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px #dce5ed;
+}
+
+.card h3 {
+    color: #087e8b;
+    margin-bottom: 10px;
+}
+
+.card p {
+    color: #526575;
+    font-size: 14px;
+}
+
+.skill {
+    text-align: center;
+    font-weight: bold;
+    color: #087e8b;
+}
+
+.goals {
+    background: #eaf4f8;
+}
+
+.goals ul {
+    max-width: 600px;
+    margin: auto;
+    padding-left: 25px;
+}
+
+.contact {
+    text-align: center;
+}
+
+footer {
+    background: #153b50;
+    color: white;
+    text-align: center;
+    padding: 22px;
+    font-size: 14px;
+}
+
+@media(max-width: 650px) {
+    header {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    nav a {
+        margin: 0 6px;
+        font-size: 12px;
+    }
+
+    .hero h1 {
+        font-size: 34px;
+    }
+
+    section {
+        padding: 45px 7%;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">Aimen Tahir</div>
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<section class="hero" id="home">
+    <h1>Hello, I'm Aimen Tahir!</h1>
+    <h2>Aspiring Data Analyst</h2>
+    <p>
+        Welcome to my professional portfolio.
+        I am learning to transform data into meaningful
+        insights through Excel, MySQL and Python.
+    </p>
+    <a class="btn" href="#projects">Explore My Projects</a>
+</section>
+
+<section id="about">
+    <h2 class="section-title">About Me</h2>
+    <div class="about">
+        <p>
+            I am an aspiring Data Analyst developing my
+            knowledge of data analysis, database management
+            and programming. I enjoy exploring data,
+            understanding patterns and solving problems
+            through analytical thinking.
+        </p>
+        <p>
+            I am currently building practical projects
+            to strengthen my technical and analytical skills.
+        </p>
+    </div>
+</section>
+
+<section id="skills">
+    <h2 class="section-title">Technical Skills</h2>
+    <div class="skills-grid">
+        <div class="card skill">Microsoft Excel</div>
+        <div class="card skill">MySQL</div>
+        <div class="card skill">SQL Queries</div>
+        <div class="card skill">Python</div>
+        <div class="card skill">Data Analysis</div>
+        <div class="card skill">Database Management</div>
+    </div>
+</section>
+
+<section id="projects">
+    <h2 class="section-title">My Projects</h2>
+    <div class="projects-grid">
+
+        <div class="card">
+            <h3>Chemistry Research Database</h3>
+            <p>
+                A MySQL database project designed to organize
+                chemistry research information and support
+                structured data analysis.
+            </p>
+            <p><strong>Tools:</strong> MySQL, SQL</p>
+        </div>
+
+        <div class="card">
+            <h3>Classic Models Analysis</h3>
+            <p>
+                Exploring a business database using SQL
+                queries, joins and business questions to
+                understand customer and sales information.
+            </p>
+            <p><strong>Tools:</strong> MySQL, SQL</p>
+        </div>
+
+        <div class="card">
+            <h3>Excel Sales Analysis</h3>
+            <p>
+                Practicing spreadsheet formulas and
+                analyzing order and sales information
+                using Microsoft Excel.
+            </p>
+            <p><strong>Tools:</strong> Microsoft Excel</p>
+        </div>
+
+        <div class="card">
+            <h3>Python Programming</h3>
+            <p>
+                Learning Python fundamentals, including
+                data types, conditional statements,
+                loops and functions.
+            </p>
+            <p><strong>Tools:</strong> Python</p>
+        </div>
+
+    </div>
+</section>
+
+<section class="goals" id="goals">
+    <h2 class="section-title">My Learning Goals</h2>
+    <ul>
+        <li>Improve SQL and database management skills.</li>
+        <li>Develop Python programming knowledge.</li>
+        <li>Learn data visualization techniques.</li>
+        <li>Build practical data analytics projects.</li>
+        <li>Strengthen analytical problem-solving skills.</li>
+    </ul>
+</section>
+
+<section class="contact" id="contact">
+    <h2 class="section-title">Let's Connect</h2>
+    <p>Thank you for visiting my portfolio!</p>
+    <a class="btn"
+       href="https://github.com/AimenTahirWork"
+       target="_blank">
+       Visit My GitHub Profile
+    </a>
+</section>
+
+<footer>
+    <p>© 2026 Aimen Tahir | Data Analyst Portfolio</p>
+    <p>Designed with HTML and CSS</p>
+</footer>
+
+</body>
+</html>
